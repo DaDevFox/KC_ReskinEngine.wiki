@@ -1,6 +1,5 @@
 Reskinning Checklist
 =
----
 * [Buildings]()
   * [Building Shader]()
   * [Outline Meshes]()
@@ -8,6 +7,5 @@ Reskinning Checklist
 
 References
 =
----
 - API
 - Common Patterns
