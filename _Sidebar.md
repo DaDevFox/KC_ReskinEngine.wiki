@@ -7,5 +7,5 @@ Reskinning Checklist
 
 References
 =
-- [API]()
-- [Common Patterns]()
+- [API](https://github.com/DaDevFox/KCReskinEngine/wiki/Reference-%7C-API)
+- [Common Patterns](https://github.com/DaDevFox/KCReskinEngine/wiki/Reference-%7C-Common-Patterns)
